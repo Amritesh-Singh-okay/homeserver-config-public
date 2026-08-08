@@ -1,0 +1,39 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Credentials / keys / certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+*.token
+*.credentials
+secrets/
+credentials/
+
+# Databases / application state
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Logs / backups
+*.log
+*.bak
+*.backup
+
+# Tailscale private machine state
+tailscaled.state
+
+# Netdata generated runtime data
+docker/netdata/lib/
+docker/netdata/cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+services:
+  filebrowser:
+    image: gtstef/filebrowser:stable
+    container_name: filebrowser
+    restart: unless-stopped
+
+    ports:
+      - "8080:80"
+
+    volumes:
+      - ${FILEBROWSER_DATA}:/home/filebrowser/data
+      - ${BULK_STORAGE}:/files
+      - ${SSD_STORAGE}:/ssd
+
+    user: "1000:1000"
