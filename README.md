@@ -1,4 +1,4 @@
-# homeserver-config-public
+# Homeserver-config-public
 
 Config files from my self-hosted Debian home server. Sharing these mostly
 for my own reference and in case they're useful to anyone else running a
